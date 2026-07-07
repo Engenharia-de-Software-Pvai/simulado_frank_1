@@ -5,8 +5,8 @@ function Calculo(){
     return(
         <div className='Calculo'>
             <Header titulo= "Cálculo de Investimento - Listagem"/>
-            <div className='content'>
-                <div className='card'>
+            <div className='calculo-content'>
+                <div className='calculo-card'>
                     <div className='form'>
                         <div className='campo-input'>
                             <label className='label'>Valor Inicial</label>

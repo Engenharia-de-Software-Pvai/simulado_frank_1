@@ -14,8 +14,8 @@ function Home() {
     return (
         <div className="Home">
             <Header titulo= "Cálculo de Investimento"/>
-            <div className='content'>
-                <div className='card'>
+            <div className='home-content'>
+                <div className='home-card'>
                     <h2>Olá você acessou essa página em /data e hora/</h2>
                     <button onClick={handleLogin}>
                         Realizar o Cálculo de Investimento

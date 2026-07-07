@@ -2,8 +2,11 @@ import './Header.css'
 
 function Header({titulo}){
     return(
-        <div className='Header'>
-            <h1>{titulo}</h1>
+        <div className='header'>
+            <div className='header-content'>
+                <h1 className='titulo'>{titulo}</h1>
+            </div>
+            
         </div>
     );
 }
