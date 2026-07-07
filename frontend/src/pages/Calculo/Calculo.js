@@ -8,9 +8,21 @@ function Calculo(){
             <div className='content'>
                 <div className='card'>
                     <div className='form'>
-                        <input></input>
-                        <input></input>
-                        <input></input>
+                        <div className='campo-input'>
+                            <label className='label'>Valor Inicial</label>
+                            <input className='input' placeholder='100'></input>
+                        </div>
+                       
+                        <div className='campo-input'>
+                            <label className='label'>Prazo Em Meses</label>
+                            <input className='input' placeholder="2"></input>
+                        </div>
+
+                        <div className='campo-input'>
+                            <label className='label'>Juros Mensal</label>
+                            <input className='input' placeholder="5"></input>
+                        </div>
+                        
                         <button>Calcular</button>
                         <p></p>
                         <button>Salvar</button>
